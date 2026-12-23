@@ -16,7 +16,7 @@
     "Synthetic 6-bit artifact and weighted-sum payoff; no versioned artifact component graph or real transmission records were downloaded.",
     "Synthetic prestige is copy-count lineage prestige; no demonstrator reliability inference or payoff observation noise.",
     "Only two environments with one abrupt shift and 10 seeds; no overlapping generations, teaching or communication network.",
-    "Copying and individual search operate under one simplified learner update rule; empirical cultural claims remain deferred."
+    "Copying and individual search operate under one simplified learner update rule; empirical cultural claims remain out of scope."
   ],
   "pinned_design": {
     "artifact_definition": "6-bit component design, payoff = weighted sum of enabled components in the current environment",
@@ -52,5 +52,5 @@
   },
   "release_boundary": "Local exploratory synthetic artifact-lineage pilot only. No remote writes, publication, merge or deposit. No empirical cultural-evolution or human-transmission claim; artifact genealogies are synthetic.",
   "schema": "culture-pilot-protocol/v1",
-  "study": "Deferred Study 24: Cumulative culture and technology"
+  "study": "GNN Research Study 24: Cumulative culture and technology"
 }

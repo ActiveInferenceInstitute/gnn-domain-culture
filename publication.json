@@ -6,17 +6,17 @@
     "scripts/illustrate.py": "ab8c2eb6fe1b34679ebb71f5356ce0d434910f056100fa8f578f4cd90b7ffd60",
     "scripts/offline.py": "22aa90ea607491b6d07afab285ce9f5f5dd9e580a1dcdcc126ddc1b059ebe614",
     "scripts/register.py": "e3375f759774d1016eefe0b9d5109cf673675f749f1b9c381bd2d2fce954d7a5",
-    "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722"
+    "tests/test_publication.py": "9323aaf0dfb2016da9161a1e70bb162d1f789f868ebeaeddbb635697c74277d1"
   },
   "concept_doi": "10.5281/zenodo.25579916",
   "conceptrecid": "25579916",
   "doi": "10.5281/zenodo.25579917",
   "doi_status": "10.5281/zenodo.25579917",
-  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-culture/releases/tag/v2026.12.23",
+  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-culture/releases/tag/v2026.12.23.1",
   "heading": "Which social learning rules preserve an invention?",
   "publication_date": "2026-12-23",
   "release_status": "published",
-  "release_tag": "v2026.12.23",
+  "release_tag": "v2026.12.23.1",
   "studies": [
     "Policy comparison (mean over 10 seeds)",
     "Known discovery and loss trace (ENV_A)"

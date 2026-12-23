@@ -49,7 +49,7 @@ def sha256_file(path: Path) -> str:
 def collect_protocol() -> dict[str, Any]:
     return {
         "schema": "culture-pilot-protocol/v1",
-        "study": "Deferred Study 24: Cumulative culture and technology",
+        "study": "GNN Research Study 24: Cumulative culture and technology",
         "date": "2026-12-22",
         "release_boundary": "Local exploratory synthetic artifact-lineage pilot only. No remote writes, publication, merge or deposit. No empirical cultural-evolution or human-transmission claim; artifact genealogies are synthetic.",
         "pinned_design": {
@@ -82,7 +82,7 @@ def collect_protocol() -> dict[str, Any]:
             "Synthetic 6-bit artifact and weighted-sum payoff; no versioned artifact component graph or real transmission records were downloaded.",
             "Synthetic prestige is copy-count lineage prestige; no demonstrator reliability inference or payoff observation noise.",
             "Only two environments with one abrupt shift and 10 seeds; no overlapping generations, teaching or communication network.",
-            "Copying and individual search operate under one simplified learner update rule; empirical cultural claims remain deferred.",
+            "Copying and individual search operate under one simplified learner update rule; empirical cultural claims remain out of scope.",
         ],
     }
 
@@ -170,7 +170,7 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
     lines = [
         "# Cumulative culture and technology pilot",
         "",
-        "Local exploratory synthetic artifact-lineage pilot for Deferred Study 24. No remote write or public release occurred.",
+        "Local exploratory synthetic artifact-lineage pilot for GNN Research Study 24. No remote write or public release occurred.",
         "",
         "## Gate checks",
         "",

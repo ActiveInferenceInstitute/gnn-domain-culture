@@ -18,7 +18,7 @@
   (+8.00) but suffers post-shift lock-in (final B 3.08); individual search has
   strongest recovery (+7.49) and 92.6 mean rediscoveries vs 13.5; prestige
   bias is slow in A (+2.70) yet ends B at 6.70 with best artifact 10.10.
-- **Deferred:** real versioned artifact graphs, transmission records,
+- **Out of scope:** real versioned artifact graphs, transmission records,
   demonstrator reliability inference, overlapping generations, teaching,
   payoff observation noise and empirical cultural claims.
 - **Boundary:** synthetic protocol only; no remote/public/archive action; prior

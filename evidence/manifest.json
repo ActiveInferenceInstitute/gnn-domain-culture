@@ -1,10 +1,11 @@
 {
   "code_files": {
-    "culture_study/__init__.py": "13e23b25f1f2777f251d2bb67232d06ad8162f67c5772f4a5091d2532f83db73",
+    "culture_study/__init__.py": "acaf258d7043d0c5e9a6cbeee6afc4eb140d8514dbee6c8408e6a377adf84acc",
     "culture_study/core.py": "70312ca37e12107d30508d42d921c9d424239d54c898844bef6cdd864e06fac6",
-    "culture_study/study.py": "000d71f96d23275c34c3e016783f899174bfec7612404f2526f117722a23f121",
+    "culture_study/study.py": "e4e1b0a846ca0f27de70eb8288cb9b3c136ec94f9c46a460e90357b44699d9ca",
     "run.sh": "ccc2a447dfda9517ea8c2bad45d1893f74c2950608e3ec12b9573f33c1678f4b",
     "tests/test_core.py": "61d8b1fc3a76c792a2d2cccbe066b02cf33cf562ef492e0a8cedaad64ae5e4c2",
+    "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722",
     "tests/test_study.py": "27aa3ca57e5053bd3737ccc29b9098c6779e029927278c6779c778c8ff7a6c2a"
   },
   "created_by": "culture_study.study",
@@ -22,12 +23,12 @@
       "sha256": "6b55429fe6397729c2a26cfa0e0b7d173030c9a6b978d4242e783a88d02a35ca"
     },
     "protocol.json": {
-      "bytes": 3006,
-      "sha256": "54e8a5ded5f26dd62ab250a35088ec559e1c3d6071f7a2eb67de286c100deb1b"
+      "bytes": 3014,
+      "sha256": "b70aa6c3805167a4fd6b39a1f71fa492ba02cf4e31a73e753d2f403cd6ed83b4"
     },
     "report.md": {
-      "bytes": 1784,
-      "sha256": "987279893d53787b9f5b9dcb4f87a3ddf0609ee166c2b4212ba5081ae7b5e51b"
+      "bytes": 1788,
+      "sha256": "258d1accc1d0e8038c798b4186f2c27dc5b1bfd58e3a648b5bb3d2652c55a9e7"
     }
   },
   "schema": "culture-manifest/v1"
