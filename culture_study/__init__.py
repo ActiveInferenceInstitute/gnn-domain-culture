@@ -1,1 +1,1 @@
-"""Local exploratory pilot for Deferred Study 24 (cumulative culture)."""
+"""Local exploratory pilot for GNN Research Study 24 (cumulative culture)."""

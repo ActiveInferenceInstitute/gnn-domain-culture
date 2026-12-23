@@ -2,7 +2,7 @@
 
 Primary evidence is shown in [@fig:results], secondary comparison in [@fig:sensitivity] and gate verification in [@fig:checks].
 
-Local exploratory synthetic artifact-lineage pilot for Deferred Study 24. No remote write or public release occurred.
+Local exploratory synthetic artifact-lineage pilot for GNN Research Study 24. No remote write or public release occurred.
 
 ## Gate checks
 

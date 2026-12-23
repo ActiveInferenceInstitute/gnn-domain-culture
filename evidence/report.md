@@ -1,6 +1,6 @@
 # Cumulative culture and technology pilot
 
-Local exploratory synthetic artifact-lineage pilot for Deferred Study 24. No remote write or public release occurred.
+Local exploratory synthetic artifact-lineage pilot for GNN Research Study 24. No remote write or public release occurred.
 
 ## Gate checks
 

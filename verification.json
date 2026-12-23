@@ -4,34 +4,33 @@
     "sha256": "c0df75f8df39818aaea4a740a249cafa2d8b413869ef2e4738ff3470e89074d6"
   },
   "code_files_sha256": {
-    "culture_study/__init__.py": "13e23b25f1f2777f251d2bb67232d06ad8162f67c5772f4a5091d2532f83db73",
+    "culture_study/__init__.py": "acaf258d7043d0c5e9a6cbeee6afc4eb140d8514dbee6c8408e6a377adf84acc",
     "culture_study/core.py": "70312ca37e12107d30508d42d921c9d424239d54c898844bef6cdd864e06fac6",
-    "culture_study/study.py": "000d71f96d23275c34c3e016783f899174bfec7612404f2526f117722a23f121",
-    "run.sh": "e6be98eade8722d240bcebf13908c521818d07f791c464369448decdc5d297ce",
+    "culture_study/study.py": "e4e1b0a846ca0f27de70eb8288cb9b3c136ec94f9c46a460e90357b44699d9ca",
+    "run.sh": "ccc2a447dfda9517ea8c2bad45d1893f74c2950608e3ec12b9573f33c1678f4b",
     "tests/test_core.py": "61d8b1fc3a76c792a2d2cccbe066b02cf33cf562ef492e0a8cedaad64ae5e4c2",
     "tests/test_study.py": "27aa3ca57e5053bd3737ccc29b9098c6779e029927278c6779c778c8ff7a6c2a"
   },
-  "deferred_rank": 24,
   "evidence": {
     "files_sha256": {
       "analysis.json": "c0df75f8df39818aaea4a740a249cafa2d8b413869ef2e4738ff3470e89074d6",
       "known-trace.json": "c143c2507db84c5c08e56931e58318d7b24677f139b1a6a114f765f71bb7d9a9",
       "population-results.json": "6b55429fe6397729c2a26cfa0e0b7d173030c9a6b978d4242e783a88d02a35ca",
-      "protocol.json": "54e8a5ded5f26dd62ab250a35088ec559e1c3d6071f7a2eb67de286c100deb1b",
-      "report.md": "987279893d53787b9f5b9dcb4f87a3ddf0609ee166c2b4212ba5081ae7b5e51b"
+      "protocol.json": "b70aa6c3805167a4fd6b39a1f71fa492ba02cf4e31a73e753d2f403cd6ed83b4",
+      "report.md": "258d1accc1d0e8038c798b4186f2c27dc5b1bfd58e3a648b5bb3d2652c55a9e7"
     },
     "manifest": "evidence/manifest.json",
-    "manifest_sha256": "a11f70694aa6af428cddf7260f6a010d7ba4c42379447cb8566bfaff5df966ce",
+    "manifest_sha256": "5177873f3ba62a7cd954220438f344ac40863743625ecf82b792afcaee1059ca",
     "replay": {
       "command": "PYTHON=python3.13 sh run.sh verify",
       "evidence_files_checked": 5,
       "log": "verification/replay.log",
-      "log_sha256": "68a7f47a9a054a36e4c4be298b1a7e6e3a7485d65abcc9cc82ab34c2b306250c",
+      "log_sha256": "3824b13a8632c2e475a2542d5590843221f56ad2213fe46ce5bec101c4d7d5f3",
       "ok": true,
       "replayed_files": 5
     },
     "study_run_log": "verification/study.log",
-    "study_run_log_sha256": "e227cc42ea8183bbdfbe64dfd43d354087cf9d0dc267174eb512ca15115927f1"
+    "study_run_log_sha256": "4546bab6d5216c93365e62edae2a88884b4576105393bdaf81402c4311725036"
   },
   "gate_checks": {
     "all_metrics_finite": true,
@@ -47,10 +46,10 @@
     "total_demonstration_events_per_run": 768
   },
   "id": "24",
-  "name": "gnn-deferred-24-culture",
+  "name": "gnn-domain-culture",
   "protocol": {
     "file": "evidence/protocol.json",
-    "sha256": "54e8a5ded5f26dd62ab250a35088ec559e1c3d6071f7a2eb67de286c100deb1b"
+    "sha256": "b70aa6c3805167a4fd6b39a1f71fa492ba02cf4e31a73e753d2f403cd6ed83b4"
   },
   "python": "3.13.18",
   "release": {
@@ -60,12 +59,13 @@
     "state": "local exploratory candidate, unreleased",
     "uploaded": false
   },
-  "schema": "gnn-deferred-study-verification/v1",
+  "research_rank": 24,
+  "schema": "gnn-research-study-verification/v1",
   "stage": "exploratory-local-pilot",
   "study_metadata": {
     "date": "2026-12-22",
     "release_boundary": "Local exploratory synthetic artifact-lineage pilot only. No remote writes, publication, merge or deposit. No empirical cultural-evolution or human-transmission claim; artifact genealogies are synthetic.",
-    "study": "Deferred Study 24: Cumulative culture and technology"
+    "study": "GNN Research Study 24: Cumulative culture and technology"
   },
   "test_runs": {
     "Python 3.13.18": {
@@ -81,8 +81,8 @@
   },
   "verification_logs_sha256": {
     "verification/check.log": "11a62e957b7b1218352db3282ac65bfe8cf61af1f121881ff46fdcfe8934728b",
-    "verification/replay.log": "68a7f47a9a054a36e4c4be298b1a7e6e3a7485d65abcc9cc82ab34c2b306250c",
-    "verification/study.log": "e227cc42ea8183bbdfbe64dfd43d354087cf9d0dc267174eb512ca15115927f1",
+    "verification/replay.log": "3824b13a8632c2e475a2542d5590843221f56ad2213fe46ce5bec101c4d7d5f3",
+    "verification/study.log": "4546bab6d5216c93365e62edae2a88884b4576105393bdaf81402c4311725036",
     "verification/test-index.csv": "1553b22b3989ce004d9a48ce4bf06927289e910a16762555656dfd7282cdceb9"
   },
   "verified_utc": "2026-12-23T03:18:45+00:00"

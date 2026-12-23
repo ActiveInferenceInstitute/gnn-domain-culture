@@ -700,7 +700,7 @@
         "Synthetic 6-bit artifact and weighted-sum payoff; no versioned artifact component graph or real transmission records were downloaded.",
         "Synthetic prestige is copy-count lineage prestige; no demonstrator reliability inference or payoff observation noise.",
         "Only two environments with one abrupt shift and 10 seeds; no overlapping generations, teaching or communication network.",
-        "Copying and individual search operate under one simplified learner update rule; empirical cultural claims remain deferred."
+        "Copying and individual search operate under one simplified learner update rule; empirical cultural claims remain out of scope."
       ],
       "pinned_design": {
         "artifact_definition": "6-bit component design, payoff = weighted sum of enabled components in the current environment",
@@ -736,16 +736,16 @@
       },
       "release_boundary": "Local exploratory synthetic artifact-lineage pilot only. No remote writes, publication, merge or deposit. No empirical cultural-evolution or human-transmission claim; artifact genealogies are synthetic.",
       "schema": "culture-pilot-protocol/v1",
-      "study": "Deferred Study 24: Cumulative culture and technology"
+      "study": "GNN Research Study 24: Cumulative culture and technology"
     }
   },
   "evidence_files_sha256": {
     "analysis.json": "c0df75f8df39818aaea4a740a249cafa2d8b413869ef2e4738ff3470e89074d6",
     "known-trace.json": "c143c2507db84c5c08e56931e58318d7b24677f139b1a6a114f765f71bb7d9a9",
     "population-results.json": "6b55429fe6397729c2a26cfa0e0b7d173030c9a6b978d4242e783a88d02a35ca",
-    "protocol.json": "54e8a5ded5f26dd62ab250a35088ec559e1c3d6071f7a2eb67de286c100deb1b"
+    "protocol.json": "b70aa6c3805167a4fd6b39a1f71fa492ba02cf4e31a73e753d2f403cd6ed83b4"
   },
-  "evidence_manifest_sha256": "b20d239521395bc1609fcbe6ecf08e6dfe7563bb21e09e40a04db8b3e4fd5075",
+  "evidence_manifest_sha256": "5177873f3ba62a7cd954220438f344ac40863743625ecf82b792afcaee1059ca",
   "study": 24,
   "title": "Cumulative culture and technology"
 }
