@@ -1,0 +1,23 @@
+{
+  "source_sha256": "1b941b59409fe64fe4aff738e797a7333aa4c1e64c6c8d7910c8e148e7239f91",
+  "formal_blocks": {},
+  "numbered_equations": {},
+  "offline_sha256": "d549554893b22bb23d267cff876705b9e29ab21486ce7240311f23276886edf2",
+  "figures": 5,
+  "pages": 12,
+  "mathml": 0,
+  "internal_links": 40,
+  "contact": "daniel@activeinference.institute",
+  "doi_status": "unreleased preprint; no DOI assigned",
+  "manuscript_doi": "",
+  "release_status": "unreleased",
+  "figure_labels": [
+    "fig:design",
+    "fig:results",
+    "fig:sensitivity",
+    "fig:checks"
+  ],
+  "commit": "358ad906304606db63afffc20e27ca8f161a93c3",
+  "pdf_sha256": "5d25b78a873a0193c4f03a463f836da459c14e1bc556a793fc06cc01da125281",
+  "evidence_manifest_sha256": "b20d239521395bc1609fcbe6ecf08e6dfe7563bb21e09e40a04db8b3e4fd5075"
+}
