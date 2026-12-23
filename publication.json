@@ -1,4 +1,9 @@
 {
+  "alphaxiv": {
+    "slug": "2612.cumulative-culture-social-learning-invention",
+    "track": "ai",
+    "url": "https://www.alphaxiv.org/abs/2612.cumulative-culture-social-learning-invention"
+  },
   "alt": "Graphical abstract. Which social learning rules preserve an invention?. Gate passes: 30 rows; all three policies present; equal demonstration Policy comparison (mean over 10 seeds): payoff_biased_copying retains the most stable-environment improvement:. Scope: Publish artifact genealogies with controlled losses of transmission. Remove access to demonstrator identity and measure when many copies of one innovation crowd out independent experiments.",
   "category": "Cultural evolution",
   "components": {
