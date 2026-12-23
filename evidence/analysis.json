@@ -1,0 +1,149 @@
+{
+  "gate_checks": {
+    "all_metrics_finite": true,
+    "demonstrations_per_learner": 2,
+    "environment_shift_generation": 8,
+    "environments_differ": true,
+    "equal_demonstration_budgets": true,
+    "independent_rediscoveries_tracked": true,
+    "known_discovery_and_loss_replayed": true,
+    "pilot_gate_satisfied": true,
+    "policies_present": true,
+    "rows": 30,
+    "total_demonstration_events_per_run": 768
+  },
+  "known_discovery_loss_trace": {
+    "checks": {
+      "discovery_increases_payoff": true,
+      "known_discovery_and_loss_replayed": true,
+      "loss_chosen_by_higher_prestige": true,
+      "prestige_loss_decreases_payoff": true,
+      "retained_improvement_kept": true,
+      "trace_matches_expected": true
+    },
+    "environment": "ENV_A",
+    "events": [
+      {
+        "action": "founder",
+        "artifact": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "payoff_env_a": 0.0,
+        "prestige": 0.1,
+        "stage": "initial"
+      },
+      {
+        "action": "mutate_on",
+        "artifact": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "payoff_env_a": 5.0,
+        "prestige": 0.2,
+        "stage": "discovery"
+      },
+      {
+        "action": "copy_high_payoff",
+        "artifact": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "payoff_env_a": 5.0,
+        "prestige": 0.6,
+        "stage": "retained_transmission"
+      },
+      {
+        "action": "copy_high_prestige",
+        "artifact": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "payoff_env_a": 3.0,
+        "prestige": 2.5,
+        "stage": "prestige_loss"
+      }
+    ],
+    "weights": [
+      5.0,
+      4.0,
+      3.0,
+      -1.0,
+      -2.0,
+      -3.0
+    ]
+  },
+  "pairwise_mean_differences": {
+    "individual_search_minus_prestige_bias": {
+      "final_env_b_mean_payoff": -0.0375,
+      "independent_rediscoveries": 79.2,
+      "post_shift_recovery": 2.620833333,
+      "retained_improvement_a": 3.883333333
+    },
+    "payoff_biased_copying_minus_individual_search": {
+      "final_env_b_mean_payoff": -3.577083334,
+      "independent_rediscoveries": -79.1,
+      "post_shift_recovery": -1.31875,
+      "retained_improvement_a": 1.420833333
+    },
+    "payoff_biased_copying_minus_prestige_bias": {
+      "final_env_b_mean_payoff": -3.614583333,
+      "independent_rediscoveries": 0.1,
+      "post_shift_recovery": 1.302083333,
+      "retained_improvement_a": 5.304166667
+    }
+  },
+  "policies": {
+    "individual_search": {
+      "best_artifact_env_b": 11.8,
+      "end_env_a_mean_payoff": 8.2125,
+      "final_env_b_mean_payoff": 6.660416667,
+      "first_env_b_mean_payoff": -0.829166667,
+      "independent_rediscoveries": 92.6,
+      "initial_mean_payoff": 1.629166667,
+      "n_seeds": 10,
+      "post_shift_recovery": 7.489583333,
+      "retained_improvement_a": 6.583333333
+    },
+    "payoff_biased_copying": {
+      "best_artifact_env_b": 8.5,
+      "end_env_a_mean_payoff": 9.641666667,
+      "final_env_b_mean_payoff": 3.083333333,
+      "first_env_b_mean_payoff": -3.0875,
+      "independent_rediscoveries": 13.5,
+      "initial_mean_payoff": 1.6375,
+      "n_seeds": 10,
+      "post_shift_recovery": 6.170833333,
+      "retained_improvement_a": 8.004166667
+    },
+    "prestige_bias": {
+      "best_artifact_env_b": 10.1,
+      "end_env_a_mean_payoff": 4.254166667,
+      "final_env_b_mean_payoff": 6.697916667,
+      "first_env_b_mean_payoff": 1.829166667,
+      "independent_rediscoveries": 13.4,
+      "initial_mean_payoff": 1.554166667,
+      "n_seeds": 10,
+      "post_shift_recovery": 4.86875,
+      "retained_improvement_a": 2.7
+    }
+  },
+  "schema": "culture-pilot-analysis/v1",
+  "unit_of_analysis": "synthetic 24-learner x 16-generation artifact population (3 policies x 10 seeds = 30 runs)"
+}

@@ -1,0 +1,118 @@
+{
+  "title": "Cumulative culture and technology: which social learning rules preserve an invention?",
+  "question": "Which social learning rules preserve an invention?",
+  "slug": "culture",
+  "category": "Cultural evolution",
+  "headlines": [
+    "Gate passes: 30 rows; all three policies present; equal demonstration",
+    "Policy comparison (mean over 10 seeds):",
+    "payoff_biased_copying retains the most stable-environment improvement:"
+  ],
+  "design": {
+    "data": "6-bit component artifacts with weighted-sum payoff; 24 learners, 16 Environment A weights `(5,4,3,-1,-2,-3)` generations 1–8; Environment B",
+    "mechanism": "Learners infer component effects and demonstrator reliability from partial designs and payoffs. Copy, modify, combine or teach. Prefer effective artifacts within a learning budget.",
+    "comparison": "Hold demonstrations per learner constant. Compare prestige bias, payoff-biased copying and individual search. Score retained improvements, independent rediscoveries and performance after an environmental shift.",
+    "gate": "Proceed once a known discovery and loss both replay and copying and search receive equal demonstration budgets. Defer empirical cultural claims until comparable transmission records and a defensible independent unit exist."
+  },
+  "gate_lines": [
+    "all_metrics_finite: True",
+    "demonstrations_per_learner: 2",
+    "environment_shift_generation: 8",
+    "environments_differ: True",
+    "equal_demonstration_budgets: True",
+    "independent_rediscoveries_tracked: True",
+    "known_discovery_and_loss_replayed: True"
+  ],
+  "footer": "Publish artifact genealogies with controlled losses of transmission. Remove access to demonstrator identity and measure when many copies of one innovation crowd out independent experiments.",
+  "alt": "Graphical abstract. Which social learning rules preserve an invention?. Gate passes: 30 rows; all three policies present; equal demonstration Policy comparison (mean over 10 seeds): payoff_biased_copying retains the most stable-environment improvement:. Scope: Publish artifact genealogies with controlled losses of transmission. Remove access to demonstrator identity and measure when many copies of one innovation crowd out independent experiments.",
+  "primary": {
+    "heading": "Policy comparison (mean over 10 seeds)",
+    "header": [
+      "Policy",
+      "Initial",
+      "End ENV_A",
+      "Retained A improvement",
+      "First ENV_B",
+      "Final ENV_B (last 4)",
+      "Post-shift recovery",
+      "Best artifact ENV_B",
+      "Rediscoveries"
+    ],
+    "rows": [
+      [
+        "prestige_bias",
+        "1.55",
+        "4.25",
+        "2.70",
+        "1.83",
+        "6.70",
+        "4.87",
+        "10.10",
+        "13.4"
+      ],
+      [
+        "payoff_biased_copying",
+        "1.64",
+        "9.64",
+        "8.00",
+        "-3.09",
+        "3.08",
+        "6.17",
+        "8.50",
+        "13.5"
+      ],
+      [
+        "individual_search",
+        "1.63",
+        "8.21",
+        "6.58",
+        "-0.83",
+        "6.66",
+        "7.49",
+        "11.80",
+        "92.6"
+      ]
+    ]
+  },
+  "secondary": {
+    "heading": "Known discovery and loss trace (ENV_A)",
+    "header": [
+      "Stage",
+      "Action",
+      "Artifact",
+      "Prestige",
+      "Payoff"
+    ],
+    "rows": [
+      [
+        "initial",
+        "founder",
+        "000000",
+        "0.1",
+        "0.0"
+      ],
+      [
+        "discovery",
+        "mutate_on",
+        "100000",
+        "0.2",
+        "5.0"
+      ],
+      [
+        "retained_transmission",
+        "copy_high_payoff",
+        "100000",
+        "0.6",
+        "5.0"
+      ],
+      [
+        "prestige_loss",
+        "copy_high_prestige",
+        "001000",
+        "2.5",
+        "3.0"
+      ]
+    ]
+  },
+  "short": "culture"
+}

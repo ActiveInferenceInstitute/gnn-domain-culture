@@ -1,0 +1,33 @@
+paper:
+  title: "Cumulative culture and technology: which social learning rules preserve an invention?"
+  cover:
+    image: docs/manuscript/figures/cover.png
+    alt: "Graphical abstract. Which social learning rules preserve an invention?. Gate passes: 30 rows; all three policies present; equal demonstration Policy comparison (mean over 10 seeds): payoff_biased_copying retains the most stable-environment improvement:. Scope: Publish artifact genealogies with controlled losses of transmission. Remove access to demonstrator identity and measure when many copies of one innovation crowd out independent experiments."
+  frontmatter:
+  - 00a_plate.md
+  - 00b_plate.md
+  - 00c_plate.md
+  - 00d_plate.md
+authors:
+- name: Daniel Ari Friedman
+  affiliation: Active Inference Institute
+  email: daniel@activeinference.institute
+  orcid: 0000-0001-6232-9096
+publication:
+  release_status: unreleased
+metadata:
+  language: en
+manuscript_dir: docs/manuscript
+rendering:
+  section_breaks: false
+  figure_height_fraction: 0.59
+  front_matter_figure_height_fraction: 0.64
+  cover_height_fraction: 0.51
+  include_date: false
+render:
+  formats:
+    pdf: true
+    html: true
+    slides: false
+    docx: false
+    epub: false
