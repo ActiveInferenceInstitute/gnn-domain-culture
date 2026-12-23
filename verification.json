@@ -1,0 +1,89 @@
+{
+  "analysis": {
+    "file": "evidence/analysis.json",
+    "sha256": "c0df75f8df39818aaea4a740a249cafa2d8b413869ef2e4738ff3470e89074d6"
+  },
+  "code_files_sha256": {
+    "culture_study/__init__.py": "13e23b25f1f2777f251d2bb67232d06ad8162f67c5772f4a5091d2532f83db73",
+    "culture_study/core.py": "70312ca37e12107d30508d42d921c9d424239d54c898844bef6cdd864e06fac6",
+    "culture_study/study.py": "000d71f96d23275c34c3e016783f899174bfec7612404f2526f117722a23f121",
+    "run.sh": "e6be98eade8722d240bcebf13908c521818d07f791c464369448decdc5d297ce",
+    "tests/test_core.py": "61d8b1fc3a76c792a2d2cccbe066b02cf33cf562ef492e0a8cedaad64ae5e4c2",
+    "tests/test_study.py": "27aa3ca57e5053bd3737ccc29b9098c6779e029927278c6779c778c8ff7a6c2a"
+  },
+  "deferred_rank": 24,
+  "evidence": {
+    "files_sha256": {
+      "analysis.json": "c0df75f8df39818aaea4a740a249cafa2d8b413869ef2e4738ff3470e89074d6",
+      "known-trace.json": "c143c2507db84c5c08e56931e58318d7b24677f139b1a6a114f765f71bb7d9a9",
+      "population-results.json": "6b55429fe6397729c2a26cfa0e0b7d173030c9a6b978d4242e783a88d02a35ca",
+      "protocol.json": "54e8a5ded5f26dd62ab250a35088ec559e1c3d6071f7a2eb67de286c100deb1b",
+      "report.md": "987279893d53787b9f5b9dcb4f87a3ddf0609ee166c2b4212ba5081ae7b5e51b"
+    },
+    "manifest": "evidence/manifest.json",
+    "manifest_sha256": "a11f70694aa6af428cddf7260f6a010d7ba4c42379447cb8566bfaff5df966ce",
+    "replay": {
+      "command": "PYTHON=python3.13 sh run.sh verify",
+      "evidence_files_checked": 5,
+      "log": "verification/replay.log",
+      "log_sha256": "68a7f47a9a054a36e4c4be298b1a7e6e3a7485d65abcc9cc82ab34c2b306250c",
+      "ok": true,
+      "replayed_files": 5
+    },
+    "study_run_log": "verification/study.log",
+    "study_run_log_sha256": "e227cc42ea8183bbdfbe64dfd43d354087cf9d0dc267174eb512ca15115927f1"
+  },
+  "gate_checks": {
+    "all_metrics_finite": true,
+    "demonstrations_per_learner": 2,
+    "environment_shift_generation": 8,
+    "environments_differ": true,
+    "equal_demonstration_budgets": true,
+    "independent_rediscoveries_tracked": true,
+    "known_discovery_and_loss_replayed": true,
+    "pilot_gate_satisfied": true,
+    "policies_present": true,
+    "rows": 30,
+    "total_demonstration_events_per_run": 768
+  },
+  "id": "24",
+  "name": "gnn-deferred-24-culture",
+  "protocol": {
+    "file": "evidence/protocol.json",
+    "sha256": "54e8a5ded5f26dd62ab250a35088ec559e1c3d6071f7a2eb67de286c100deb1b"
+  },
+  "python": "3.13.18",
+  "release": {
+    "merged": false,
+    "public_release": false,
+    "remote_actions": "none",
+    "state": "local exploratory candidate, unreleased",
+    "uploaded": false
+  },
+  "schema": "gnn-deferred-study-verification/v1",
+  "stage": "exploratory-local-pilot",
+  "study_metadata": {
+    "date": "2026-12-22",
+    "release_boundary": "Local exploratory synthetic artifact-lineage pilot only. No remote writes, publication, merge or deposit. No empirical cultural-evolution or human-transmission claim; artifact genealogies are synthetic.",
+    "study": "Deferred Study 24: Cumulative culture and technology"
+  },
+  "test_runs": {
+    "Python 3.13.18": {
+      "command": "PYTHON=python3.13 sh run.sh check",
+      "log": "verification/check.log",
+      "log_sha256": "11a62e957b7b1218352db3282ac65bfe8cf61af1f121881ff46fdcfe8934728b",
+      "skipped": 0,
+      "status": "pass",
+      "test_index": "verification/test-index.csv",
+      "test_index_sha256": "1553b22b3989ce004d9a48ce4bf06927289e910a16762555656dfd7282cdceb9",
+      "tests": 8
+    }
+  },
+  "verification_logs_sha256": {
+    "verification/check.log": "11a62e957b7b1218352db3282ac65bfe8cf61af1f121881ff46fdcfe8934728b",
+    "verification/replay.log": "68a7f47a9a054a36e4c4be298b1a7e6e3a7485d65abcc9cc82ab34c2b306250c",
+    "verification/study.log": "e227cc42ea8183bbdfbe64dfd43d354087cf9d0dc267174eb512ca15115927f1",
+    "verification/test-index.csv": "1553b22b3989ce004d9a48ce4bf06927289e910a16762555656dfd7282cdceb9"
+  },
+  "verified_utc": "2026-12-23T03:18:45+00:00"
+}

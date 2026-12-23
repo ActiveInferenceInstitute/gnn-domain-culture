@@ -1,0 +1,13 @@
+test_all_populations_schema (test_core.CultureCoreTests.test_all_populations_schema) ... ok
+test_demo_choosers (test_core.CultureCoreTests.test_demo_choosers) ... ok
+test_flip_one_bit_is_deterministic_and_changes_one_bit (test_core.CultureCoreTests.test_flip_one_bit_is_deterministic_and_changes_one_bit) ... ok
+test_known_discovery_loss_trace (test_core.CultureCoreTests.test_known_discovery_loss_trace) ... ok
+test_payoff_and_environment_optima (test_core.CultureCoreTests.test_payoff_and_environment_optima) ... ok
+test_population_determinism_and_demo_budget (test_core.CultureCoreTests.test_population_determinism_and_demo_budget) ... ok
+test_generate_and_verify_evidence (test_study.CultureStudyTests.test_generate_and_verify_evidence) ... ok
+test_protocol_declares_equal_demo_budget_and_boundary (test_study.CultureStudyTests.test_protocol_declares_equal_demo_budget_and_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.100s
+
+OK

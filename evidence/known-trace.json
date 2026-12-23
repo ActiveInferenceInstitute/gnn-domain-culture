@@ -1,0 +1,77 @@
+{
+  "checks": {
+    "discovery_increases_payoff": true,
+    "known_discovery_and_loss_replayed": true,
+    "loss_chosen_by_higher_prestige": true,
+    "prestige_loss_decreases_payoff": true,
+    "retained_improvement_kept": true,
+    "trace_matches_expected": true
+  },
+  "environment": "ENV_A",
+  "events": [
+    {
+      "action": "founder",
+      "artifact": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "payoff_env_a": 0.0,
+      "prestige": 0.1,
+      "stage": "initial"
+    },
+    {
+      "action": "mutate_on",
+      "artifact": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "payoff_env_a": 5.0,
+      "prestige": 0.2,
+      "stage": "discovery"
+    },
+    {
+      "action": "copy_high_payoff",
+      "artifact": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "payoff_env_a": 5.0,
+      "prestige": 0.6,
+      "stage": "retained_transmission"
+    },
+    {
+      "action": "copy_high_prestige",
+      "artifact": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "payoff_env_a": 3.0,
+      "prestige": 2.5,
+      "stage": "prestige_loss"
+    }
+  ],
+  "weights": [
+    5.0,
+    4.0,
+    3.0,
+    -1.0,
+    -2.0,
+    -3.0
+  ]
+}

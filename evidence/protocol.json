@@ -1,0 +1,56 @@
+{
+  "comparison": {
+    "independent_rediscoveries": "learner steps where child turns on a component absent from its source and strictly improves payoff under current environment",
+    "known_trace": "scripted initial -> discovery -> retained transmission -> high-prestige loss trace replayed under ENV_A",
+    "policies": [
+      "prestige_bias",
+      "payoff_biased_copying",
+      "individual_search"
+    ],
+    "post_shift_performance": "first ENV_B generation mean payoff, mean payoff over last 4 generations, best artifact ENV_B payoff, and recovery (last 4 mean minus first B)",
+    "retained_improvement": "end of ENV_A mean payoff minus initial mean payoff"
+  },
+  "date": "2026-12-22",
+  "gate_checks": "known discovery and loss replay, equal demonstration budgets across policies, all policies present, finite metrics, deterministic replay.",
+  "limitations": [
+    "Synthetic 6-bit artifact and weighted-sum payoff; no versioned artifact component graph or real transmission records were downloaded.",
+    "Synthetic prestige is copy-count lineage prestige; no demonstrator reliability inference or payoff observation noise.",
+    "Only two environments with one abrupt shift and 10 seeds; no overlapping generations, teaching or communication network.",
+    "Copying and individual search operate under one simplified learner update rule; empirical cultural claims remain deferred."
+  ],
+  "pinned_design": {
+    "artifact_definition": "6-bit component design, payoff = weighted sum of enabled components in the current environment",
+    "components": 6,
+    "copy_mutation_probability": 0.15,
+    "demo_budget": 2,
+    "environment_a_weights": [
+      5.0,
+      4.0,
+      3.0,
+      -1.0,
+      -2.0,
+      -3.0
+    ],
+    "environment_b_weights": [
+      -3.0,
+      -2.0,
+      -1.0,
+      5.0,
+      4.0,
+      3.0
+    ],
+    "environment_rule": "ENV_A for generations 1..8; ENV_B for generations 9..16; optimal A artifact 111000 payoff 12, optimal B artifact 000111 payoff 12, old A optimum becomes -6 under B",
+    "generations": 16,
+    "initial_on_probability": 0.25,
+    "learners": 24,
+    "prestige": "initial random [0, 0.5); copied child inherits parent prestige + 1; individual search keeps own prestige",
+    "search_exploration_probability": 0.1,
+    "seed_base": 24000,
+    "seeds": 10,
+    "shift_generation": 8,
+    "transmission": "each learner receives exactly two demos per generation under every policy; copying policies choose one demo and mutate one random bit with probability 0.15; individual search ignores demos and accepts one random bit flip from its own artifact if payoff non-decreasing (or with probability 0.10)"
+  },
+  "release_boundary": "Local exploratory synthetic artifact-lineage pilot only. No remote writes, publication, merge or deposit. No empirical cultural-evolution or human-transmission claim; artifact genealogies are synthetic.",
+  "schema": "culture-pilot-protocol/v1",
+  "study": "Deferred Study 24: Cumulative culture and technology"
+}

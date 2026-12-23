@@ -1,0 +1,751 @@
+{
+  "derived": {
+    "rank": 24,
+    "tests": 3
+  },
+  "evidence": {
+    "analysis.json": {
+      "gate_checks": {
+        "all_metrics_finite": true,
+        "demonstrations_per_learner": 2,
+        "environment_shift_generation": 8,
+        "environments_differ": true,
+        "equal_demonstration_budgets": true,
+        "independent_rediscoveries_tracked": true,
+        "known_discovery_and_loss_replayed": true,
+        "pilot_gate_satisfied": true,
+        "policies_present": true,
+        "rows": 30,
+        "total_demonstration_events_per_run": 768
+      },
+      "known_discovery_loss_trace": {
+        "checks": {
+          "discovery_increases_payoff": true,
+          "known_discovery_and_loss_replayed": true,
+          "loss_chosen_by_higher_prestige": true,
+          "prestige_loss_decreases_payoff": true,
+          "retained_improvement_kept": true,
+          "trace_matches_expected": true
+        },
+        "environment": "ENV_A",
+        "events": [
+          {
+            "action": "founder",
+            "artifact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "payoff_env_a": 0.0,
+            "prestige": 0.1,
+            "stage": "initial"
+          },
+          {
+            "action": "mutate_on",
+            "artifact": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "payoff_env_a": 5.0,
+            "prestige": 0.2,
+            "stage": "discovery"
+          },
+          {
+            "action": "copy_high_payoff",
+            "artifact": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "payoff_env_a": 5.0,
+            "prestige": 0.6,
+            "stage": "retained_transmission"
+          },
+          {
+            "action": "copy_high_prestige",
+            "artifact": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "payoff_env_a": 3.0,
+            "prestige": 2.5,
+            "stage": "prestige_loss"
+          }
+        ],
+        "weights": [
+          5.0,
+          4.0,
+          3.0,
+          -1.0,
+          -2.0,
+          -3.0
+        ]
+      },
+      "pairwise_mean_differences": {
+        "individual_search_minus_prestige_bias": {
+          "final_env_b_mean_payoff": -0.0375,
+          "independent_rediscoveries": 79.2,
+          "post_shift_recovery": 2.620833333,
+          "retained_improvement_a": 3.883333333
+        },
+        "payoff_biased_copying_minus_individual_search": {
+          "final_env_b_mean_payoff": -3.577083334,
+          "independent_rediscoveries": -79.1,
+          "post_shift_recovery": -1.31875,
+          "retained_improvement_a": 1.420833333
+        },
+        "payoff_biased_copying_minus_prestige_bias": {
+          "final_env_b_mean_payoff": -3.614583333,
+          "independent_rediscoveries": 0.1,
+          "post_shift_recovery": 1.302083333,
+          "retained_improvement_a": 5.304166667
+        }
+      },
+      "policies": {
+        "individual_search": {
+          "best_artifact_env_b": 11.8,
+          "end_env_a_mean_payoff": 8.2125,
+          "final_env_b_mean_payoff": 6.660416667,
+          "first_env_b_mean_payoff": -0.829166667,
+          "independent_rediscoveries": 92.6,
+          "initial_mean_payoff": 1.629166667,
+          "n_seeds": 10,
+          "post_shift_recovery": 7.489583333,
+          "retained_improvement_a": 6.583333333
+        },
+        "payoff_biased_copying": {
+          "best_artifact_env_b": 8.5,
+          "end_env_a_mean_payoff": 9.641666667,
+          "final_env_b_mean_payoff": 3.083333333,
+          "first_env_b_mean_payoff": -3.0875,
+          "independent_rediscoveries": 13.5,
+          "initial_mean_payoff": 1.6375,
+          "n_seeds": 10,
+          "post_shift_recovery": 6.170833333,
+          "retained_improvement_a": 8.004166667
+        },
+        "prestige_bias": {
+          "best_artifact_env_b": 10.1,
+          "end_env_a_mean_payoff": 4.254166667,
+          "final_env_b_mean_payoff": 6.697916667,
+          "first_env_b_mean_payoff": 1.829166667,
+          "independent_rediscoveries": 13.4,
+          "initial_mean_payoff": 1.554166667,
+          "n_seeds": 10,
+          "post_shift_recovery": 4.86875,
+          "retained_improvement_a": 2.7
+        }
+      },
+      "schema": "culture-pilot-analysis/v1",
+      "unit_of_analysis": "synthetic 24-learner x 16-generation artifact population (3 policies x 10 seeds = 30 runs)"
+    },
+    "known-trace.json": {
+      "checks": {
+        "discovery_increases_payoff": true,
+        "known_discovery_and_loss_replayed": true,
+        "loss_chosen_by_higher_prestige": true,
+        "prestige_loss_decreases_payoff": true,
+        "retained_improvement_kept": true,
+        "trace_matches_expected": true
+      },
+      "environment": "ENV_A",
+      "events": [
+        {
+          "action": "founder",
+          "artifact": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "payoff_env_a": 0.0,
+          "prestige": 0.1,
+          "stage": "initial"
+        },
+        {
+          "action": "mutate_on",
+          "artifact": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "payoff_env_a": 5.0,
+          "prestige": 0.2,
+          "stage": "discovery"
+        },
+        {
+          "action": "copy_high_payoff",
+          "artifact": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "payoff_env_a": 5.0,
+          "prestige": 0.6,
+          "stage": "retained_transmission"
+        },
+        {
+          "action": "copy_high_prestige",
+          "artifact": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "payoff_env_a": 3.0,
+          "prestige": 2.5,
+          "stage": "prestige_loss"
+        }
+      ],
+      "weights": [
+        5.0,
+        4.0,
+        3.0,
+        -1.0,
+        -2.0,
+        -3.0
+      ]
+    },
+    "population-results.json": [
+      {
+        "best_artifact_env_b": 12.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": -0.416666667,
+        "final_env_b_mean_payoff": 7.552083333,
+        "first_env_b_mean_payoff": 2.416666667,
+        "independent_rediscoveries": 15,
+        "initial_mean_payoff": 1.583333333,
+        "policy": "prestige_bias",
+        "post_shift_recovery": 5.135416667,
+        "retained_improvement_a": -2.0,
+        "seed": 0,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 12.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": -0.083333333,
+        "final_env_b_mean_payoff": 7.510416667,
+        "first_env_b_mean_payoff": 3.166666667,
+        "independent_rediscoveries": 10,
+        "initial_mean_payoff": 1.5,
+        "policy": "prestige_bias",
+        "post_shift_recovery": 4.34375,
+        "retained_improvement_a": -1.583333333,
+        "seed": 1,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 9.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 7.125,
+        "final_env_b_mean_payoff": 4.302083333,
+        "first_env_b_mean_payoff": 0.625,
+        "independent_rediscoveries": 19,
+        "initial_mean_payoff": 1.333333333,
+        "policy": "prestige_bias",
+        "post_shift_recovery": 3.677083333,
+        "retained_improvement_a": 5.791666667,
+        "seed": 2,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 9.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 2.25,
+        "final_env_b_mean_payoff": 5.59375,
+        "first_env_b_mean_payoff": 0.166666667,
+        "independent_rediscoveries": 10,
+        "initial_mean_payoff": 1.458333333,
+        "policy": "prestige_bias",
+        "post_shift_recovery": 5.427083333,
+        "retained_improvement_a": 0.791666667,
+        "seed": 3,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 12.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 5.291666667,
+        "final_env_b_mean_payoff": 8.9375,
+        "first_env_b_mean_payoff": 2.333333333,
+        "independent_rediscoveries": 14,
+        "initial_mean_payoff": 0.833333333,
+        "policy": "prestige_bias",
+        "post_shift_recovery": 6.604166667,
+        "retained_improvement_a": 4.458333333,
+        "seed": 4,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 11.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 5.083333333,
+        "final_env_b_mean_payoff": 7.71875,
+        "first_env_b_mean_payoff": 1.041666667,
+        "independent_rediscoveries": 25,
+        "initial_mean_payoff": 1.541666667,
+        "policy": "prestige_bias",
+        "post_shift_recovery": 6.677083333,
+        "retained_improvement_a": 3.541666667,
+        "seed": 5,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 9.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 6.541666667,
+        "final_env_b_mean_payoff": 6.458333333,
+        "first_env_b_mean_payoff": 1.958333333,
+        "independent_rediscoveries": 9,
+        "initial_mean_payoff": 2.583333333,
+        "policy": "prestige_bias",
+        "post_shift_recovery": 4.5,
+        "retained_improvement_a": 3.958333333,
+        "seed": 6,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 12.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 0.666666667,
+        "final_env_b_mean_payoff": 10.239583333,
+        "first_env_b_mean_payoff": 6.625,
+        "independent_rediscoveries": 14,
+        "initial_mean_payoff": 0.583333333,
+        "policy": "prestige_bias",
+        "post_shift_recovery": 3.614583333,
+        "retained_improvement_a": 0.083333333,
+        "seed": 7,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 8.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 5.708333333,
+        "final_env_b_mean_payoff": 5.354166667,
+        "first_env_b_mean_payoff": 0.958333333,
+        "independent_rediscoveries": 11,
+        "initial_mean_payoff": 1.708333333,
+        "policy": "prestige_bias",
+        "post_shift_recovery": 4.395833333,
+        "retained_improvement_a": 4.0,
+        "seed": 8,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 7.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 10.375,
+        "final_env_b_mean_payoff": 3.3125,
+        "first_env_b_mean_payoff": -1.0,
+        "independent_rediscoveries": 7,
+        "initial_mean_payoff": 2.416666667,
+        "policy": "prestige_bias",
+        "post_shift_recovery": 4.3125,
+        "retained_improvement_a": 7.958333333,
+        "seed": 9,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 11.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 11.458333333,
+        "final_env_b_mean_payoff": 1.854166667,
+        "first_env_b_mean_payoff": -4.166666667,
+        "independent_rediscoveries": 10,
+        "initial_mean_payoff": 1.833333333,
+        "policy": "payoff_biased_copying",
+        "post_shift_recovery": 6.020833333,
+        "retained_improvement_a": 9.625,
+        "seed": 0,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 7.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 5.541666667,
+        "final_env_b_mean_payoff": 4.447916667,
+        "first_env_b_mean_payoff": 0.75,
+        "independent_rediscoveries": 9,
+        "initial_mean_payoff": 1.458333333,
+        "policy": "payoff_biased_copying",
+        "post_shift_recovery": 3.697916667,
+        "retained_improvement_a": 4.083333333,
+        "seed": 1,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 11.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 11.125,
+        "final_env_b_mean_payoff": 4.552083333,
+        "first_env_b_mean_payoff": -4.291666667,
+        "independent_rediscoveries": 12,
+        "initial_mean_payoff": 1.125,
+        "policy": "payoff_biased_copying",
+        "post_shift_recovery": 8.84375,
+        "retained_improvement_a": 10.0,
+        "seed": 2,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 7.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 10.541666667,
+        "final_env_b_mean_payoff": 1.260416667,
+        "first_env_b_mean_payoff": -3.333333333,
+        "independent_rediscoveries": 15,
+        "initial_mean_payoff": 1.75,
+        "policy": "payoff_biased_copying",
+        "post_shift_recovery": 4.59375,
+        "retained_improvement_a": 8.791666667,
+        "seed": 3,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 7.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 11.875,
+        "final_env_b_mean_payoff": 0.895833333,
+        "first_env_b_mean_payoff": -5.0,
+        "independent_rediscoveries": 12,
+        "initial_mean_payoff": 1.833333333,
+        "policy": "payoff_biased_copying",
+        "post_shift_recovery": 5.895833333,
+        "retained_improvement_a": 10.041666667,
+        "seed": 4,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 11.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 7.208333333,
+        "final_env_b_mean_payoff": 5.958333333,
+        "first_env_b_mean_payoff": -0.958333333,
+        "independent_rediscoveries": 12,
+        "initial_mean_payoff": 0.916666667,
+        "policy": "payoff_biased_copying",
+        "post_shift_recovery": 6.916666667,
+        "retained_improvement_a": 6.291666667,
+        "seed": 5,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 7.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 10.875,
+        "final_env_b_mean_payoff": 1.583333333,
+        "first_env_b_mean_payoff": -4.0,
+        "independent_rediscoveries": 15,
+        "initial_mean_payoff": 2.666666667,
+        "policy": "payoff_biased_copying",
+        "post_shift_recovery": 5.583333333,
+        "retained_improvement_a": 8.208333333,
+        "seed": 6,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 7.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 9.875,
+        "final_env_b_mean_payoff": 2.927083333,
+        "first_env_b_mean_payoff": -4.708333333,
+        "independent_rediscoveries": 14,
+        "initial_mean_payoff": 2.833333333,
+        "policy": "payoff_biased_copying",
+        "post_shift_recovery": 7.635416667,
+        "retained_improvement_a": 7.041666667,
+        "seed": 7,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 8.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 9.458333333,
+        "final_env_b_mean_payoff": 4.09375,
+        "first_env_b_mean_payoff": -1.0,
+        "independent_rediscoveries": 16,
+        "initial_mean_payoff": 1.416666667,
+        "policy": "payoff_biased_copying",
+        "post_shift_recovery": 5.09375,
+        "retained_improvement_a": 8.041666667,
+        "seed": 8,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 9.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 8.458333333,
+        "final_env_b_mean_payoff": 3.260416667,
+        "first_env_b_mean_payoff": -4.166666667,
+        "independent_rediscoveries": 20,
+        "initial_mean_payoff": 0.541666667,
+        "policy": "payoff_biased_copying",
+        "post_shift_recovery": 7.427083333,
+        "retained_improvement_a": 7.916666667,
+        "seed": 9,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 12.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 6.958333333,
+        "final_env_b_mean_payoff": 6.572916667,
+        "first_env_b_mean_payoff": -0.416666667,
+        "independent_rediscoveries": 89,
+        "initial_mean_payoff": 1.291666667,
+        "policy": "individual_search",
+        "post_shift_recovery": 6.989583333,
+        "retained_improvement_a": 5.666666667,
+        "seed": 0,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 12.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 8.083333333,
+        "final_env_b_mean_payoff": 7.5,
+        "first_env_b_mean_payoff": -0.75,
+        "independent_rediscoveries": 86,
+        "initial_mean_payoff": 2.958333333,
+        "policy": "individual_search",
+        "post_shift_recovery": 8.25,
+        "retained_improvement_a": 5.125,
+        "seed": 1,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 10.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 8.875,
+        "final_env_b_mean_payoff": 6.197916667,
+        "first_env_b_mean_payoff": -0.583333333,
+        "independent_rediscoveries": 94,
+        "initial_mean_payoff": 0.875,
+        "policy": "individual_search",
+        "post_shift_recovery": 6.78125,
+        "retained_improvement_a": 8.0,
+        "seed": 2,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 12.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 8.416666667,
+        "final_env_b_mean_payoff": 6.010416667,
+        "first_env_b_mean_payoff": -0.916666667,
+        "independent_rediscoveries": 90,
+        "initial_mean_payoff": 1.958333333,
+        "policy": "individual_search",
+        "post_shift_recovery": 6.927083333,
+        "retained_improvement_a": 6.458333333,
+        "seed": 3,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 12.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 8.458333333,
+        "final_env_b_mean_payoff": 5.979166667,
+        "first_env_b_mean_payoff": -1.416666667,
+        "independent_rediscoveries": 95,
+        "initial_mean_payoff": 1.125,
+        "policy": "individual_search",
+        "post_shift_recovery": 7.395833333,
+        "retained_improvement_a": 7.333333333,
+        "seed": 4,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 12.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 8.208333333,
+        "final_env_b_mean_payoff": 6.979166667,
+        "first_env_b_mean_payoff": -0.833333333,
+        "independent_rediscoveries": 104,
+        "initial_mean_payoff": 1.708333333,
+        "policy": "individual_search",
+        "post_shift_recovery": 7.8125,
+        "retained_improvement_a": 6.5,
+        "seed": 5,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 12.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 8.791666667,
+        "final_env_b_mean_payoff": 6.96875,
+        "first_env_b_mean_payoff": -0.541666667,
+        "independent_rediscoveries": 92,
+        "initial_mean_payoff": 2.583333333,
+        "policy": "individual_search",
+        "post_shift_recovery": 7.510416667,
+        "retained_improvement_a": 6.208333333,
+        "seed": 6,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 12.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 7.916666667,
+        "final_env_b_mean_payoff": 6.479166667,
+        "first_env_b_mean_payoff": -1.25,
+        "independent_rediscoveries": 91,
+        "initial_mean_payoff": 0.375,
+        "policy": "individual_search",
+        "post_shift_recovery": 7.729166667,
+        "retained_improvement_a": 7.541666667,
+        "seed": 7,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 12.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 7.916666667,
+        "final_env_b_mean_payoff": 6.697916667,
+        "first_env_b_mean_payoff": -0.25,
+        "independent_rediscoveries": 87,
+        "initial_mean_payoff": 1.541666667,
+        "policy": "individual_search",
+        "post_shift_recovery": 6.947916667,
+        "retained_improvement_a": 6.375,
+        "seed": 8,
+        "shift_generation": 8
+      },
+      {
+        "best_artifact_env_b": 12.0,
+        "demonstration_events": 768,
+        "demonstrations_per_learner": 2,
+        "end_env_a_mean_payoff": 8.5,
+        "final_env_b_mean_payoff": 7.21875,
+        "first_env_b_mean_payoff": -1.333333333,
+        "independent_rediscoveries": 98,
+        "initial_mean_payoff": 1.875,
+        "policy": "individual_search",
+        "post_shift_recovery": 8.552083333,
+        "retained_improvement_a": 6.625,
+        "seed": 9,
+        "shift_generation": 8
+      }
+    ],
+    "protocol.json": {
+      "comparison": {
+        "independent_rediscoveries": "learner steps where child turns on a component absent from its source and strictly improves payoff under current environment",
+        "known_trace": "scripted initial -> discovery -> retained transmission -> high-prestige loss trace replayed under ENV_A",
+        "policies": [
+          "prestige_bias",
+          "payoff_biased_copying",
+          "individual_search"
+        ],
+        "post_shift_performance": "first ENV_B generation mean payoff, mean payoff over last 4 generations, best artifact ENV_B payoff, and recovery (last 4 mean minus first B)",
+        "retained_improvement": "end of ENV_A mean payoff minus initial mean payoff"
+      },
+      "date": "2026-12-22",
+      "gate_checks": "known discovery and loss replay, equal demonstration budgets across policies, all policies present, finite metrics, deterministic replay.",
+      "limitations": [
+        "Synthetic 6-bit artifact and weighted-sum payoff; no versioned artifact component graph or real transmission records were downloaded.",
+        "Synthetic prestige is copy-count lineage prestige; no demonstrator reliability inference or payoff observation noise.",
+        "Only two environments with one abrupt shift and 10 seeds; no overlapping generations, teaching or communication network.",
+        "Copying and individual search operate under one simplified learner update rule; empirical cultural claims remain deferred."
+      ],
+      "pinned_design": {
+        "artifact_definition": "6-bit component design, payoff = weighted sum of enabled components in the current environment",
+        "components": 6,
+        "copy_mutation_probability": 0.15,
+        "demo_budget": 2,
+        "environment_a_weights": [
+          5.0,
+          4.0,
+          3.0,
+          -1.0,
+          -2.0,
+          -3.0
+        ],
+        "environment_b_weights": [
+          -3.0,
+          -2.0,
+          -1.0,
+          5.0,
+          4.0,
+          3.0
+        ],
+        "environment_rule": "ENV_A for generations 1..8; ENV_B for generations 9..16; optimal A artifact 111000 payoff 12, optimal B artifact 000111 payoff 12, old A optimum becomes -6 under B",
+        "generations": 16,
+        "initial_on_probability": 0.25,
+        "learners": 24,
+        "prestige": "initial random [0, 0.5); copied child inherits parent prestige + 1; individual search keeps own prestige",
+        "search_exploration_probability": 0.1,
+        "seed_base": 24000,
+        "seeds": 10,
+        "shift_generation": 8,
+        "transmission": "each learner receives exactly two demos per generation under every policy; copying policies choose one demo and mutate one random bit with probability 0.15; individual search ignores demos and accepts one random bit flip from its own artifact if payoff non-decreasing (or with probability 0.10)"
+      },
+      "release_boundary": "Local exploratory synthetic artifact-lineage pilot only. No remote writes, publication, merge or deposit. No empirical cultural-evolution or human-transmission claim; artifact genealogies are synthetic.",
+      "schema": "culture-pilot-protocol/v1",
+      "study": "Deferred Study 24: Cumulative culture and technology"
+    }
+  },
+  "evidence_files_sha256": {
+    "analysis.json": "c0df75f8df39818aaea4a740a249cafa2d8b413869ef2e4738ff3470e89074d6",
+    "known-trace.json": "c143c2507db84c5c08e56931e58318d7b24677f139b1a6a114f765f71bb7d9a9",
+    "population-results.json": "6b55429fe6397729c2a26cfa0e0b7d173030c9a6b978d4242e783a88d02a35ca",
+    "protocol.json": "54e8a5ded5f26dd62ab250a35088ec559e1c3d6071f7a2eb67de286c100deb1b"
+  },
+  "evidence_manifest_sha256": "b20d239521395bc1609fcbe6ecf08e6dfe7563bb21e09e40a04db8b3e4fd5075",
+  "study": 24,
+  "title": "Cumulative culture and technology"
+}
