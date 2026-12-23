@@ -5,7 +5,7 @@
     "culture_study/study.py": "e4e1b0a846ca0f27de70eb8288cb9b3c136ec94f9c46a460e90357b44699d9ca",
     "run.sh": "ccc2a447dfda9517ea8c2bad45d1893f74c2950608e3ec12b9573f33c1678f4b",
     "tests/test_core.py": "61d8b1fc3a76c792a2d2cccbe066b02cf33cf562ef492e0a8cedaad64ae5e4c2",
-    "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722",
+    "tests/test_publication.py": "9323aaf0dfb2016da9161a1e70bb162d1f789f868ebeaeddbb635697c74277d1",
     "tests/test_study.py": "27aa3ca57e5053bd3737ccc29b9098c6779e029927278c6779c778c8ff7a6c2a"
   },
   "created_by": "culture_study.study",
